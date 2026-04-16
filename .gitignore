@@ -1,0 +1,16 @@
+# Caches
+/.bundle
+/.sass-cache
+
+# Gemfile locks ignored for gems
+/Gemfile.lock
+
+# Generated documentation and assets
+/doc
+/public/assets
+
+# Build gems
+*.gem
+
+# Temp area, used for testing artifacts
+/tmp
